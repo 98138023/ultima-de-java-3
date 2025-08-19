@@ -1,0 +1,72 @@
+* {
+     font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: black;
+ 
+}
+img {
+  margin-left: auto;
+  margin-right: auto;
+ display: flex;
+}
+h2 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 127px;
+  margin-bottom: 20px;
+  width: 299px;
+height: 20px;
+flex-shrink: 0;
+color: #FFF;
+font-size: 32px;
+font-weight: 400;
+}
+div {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* espaço entre os inputs */
+}
+
+.input-min,.input-max {
+  width: 342px;
+  line-height: 10px;
+  height: 50px;
+  cursor: pointer;
+  font-size: 40px;
+  font-weight: 500;
+  border-radius: 14px;
+border: 1px solid rgba(255, 255, 255, 0.20);
+
+background: rgba(255, 255, 255, 0.25);
+  
+   
+  
+}
+button {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: 342px;
+  height: 72px;
+font: 700px;
+  padding: 0px 76px;
+  color: #FFF;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 36px;
+
+ 
+line-height: 2.5px; 
+border-radius: 10px;
+background: #AEC346;
+cursor: pointer;
+
+}
+
+
